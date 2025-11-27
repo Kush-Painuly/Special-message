@@ -223,7 +223,7 @@ export default function LyricsScreen() {
             className="text-3xl md:text-4xl font-semibold px-4 text-center"
           >
             For My Haseen Girl❤️ <br />
-            Honey! Please Open Your Cupboard
+            Honey! Please Open Your Drawer
           </motion.h2>
         </motion.div>
       )}
